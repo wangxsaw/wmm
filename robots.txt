@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wangxsaw.github.io/wmm/sitemap.xml
